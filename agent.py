@@ -56,8 +56,8 @@ def answer_question(query: str, chunks: list[dict], idf: dict[str, float]) -> st
             "Add a note covering this topic and re-run `python indexer.py`."
         )
 
-    return (
-        f"} — {best_chunk['heading']} | similarity={best_score:.2f}]\n\n"
+   return (
+        f"[{best_chunk['source']} — {best_chunk['heading']} | similarity={best_score:.2f}]\n\n"
         f"{best_chunk['text']}"
     )
 
