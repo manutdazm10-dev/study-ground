@@ -57,8 +57,7 @@ def answer_question(query: str, chunks: list[dict], idf: dict[str, float]) -> st
         )
 
    return (
-        f"[{best_chunk['source']} — {best_chunk['heading']} | similarity={best_score:.2f}]\n\n"
-        f"{best_chunk['text']}"
+        f"[[best_chunk['source'] — {best_chunk['heading']} | similarity={best_score:.2f}]
     )
 
 
