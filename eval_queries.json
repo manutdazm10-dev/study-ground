@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ml_01",
+    "query": "supervised vs unsupervised learning",
+    "expected_abstain": false,
+    "expected_source": "ml_basics.md",
+    "expected_heading_contains": "Supervised vs Unsupervised"
+  },
+  {
+    "id": "dbms_01",
+    "query": "normalization 1NF 2NF 3NF",
+    "expected_abstain": false,
+    "expected_source": "dbms_notes.md",
+    "expected_heading_contains": "Normalization"
+  },
+  {
+    "id": "dbms_02",
+    "query": "ACID properties atomicity consistency",
+    "expected_abstain": false,
+    "expected_source": "dbms_notes.md",
+    "expected_heading_contains": "ACID"
+  },
+  {
+    "id": "oob_01",
+    "query": "binary search tree complexity",
+    "expected_abstain": true,
+    "expected_source": null,
+    "expected_heading_contains": null
+  },
+  {
+    "id": "oob_02",
+    "query": "how are you?",
+    "expected_abstain": true,
+    "expected_source": null,
+    "expected_heading_contains": null
+  }
+]

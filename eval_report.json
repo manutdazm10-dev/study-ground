@@ -1,0 +1,55 @@
+{
+  "threshold": 0.18,
+  "total": 5,
+  "passed": 5,
+  "pass_rate": 1.0,
+  "abstention_accuracy": 1.0,
+  "source_hit_rate": 1.0,
+  "results": [
+    {
+      "id": "ml_01",
+      "query": "supervised vs unsupervised learning",
+      "score": 0.6667,
+      "abstained": false,
+      "source": "ml_basics.md",
+      "heading": "Supervised vs Unsupervised Learning",
+      "passed": true
+    },
+    {
+      "id": "dbms_01",
+      "query": "normalization 1NF 2NF 3NF",
+      "score": 0.8165,
+      "abstained": false,
+      "source": "dbms_notes.md",
+      "heading": "Normalization",
+      "passed": true
+    },
+    {
+      "id": "dbms_02",
+      "query": "ACID properties atomicity consistency",
+      "score": 0.8165,
+      "abstained": false,
+      "source": "dbms_notes.md",
+      "heading": "ACID Properties",
+      "passed": true
+    },
+    {
+      "id": "oob_01",
+      "query": "binary search tree complexity",
+      "score": 0.0,
+      "abstained": true,
+      "source": null,
+      "heading": null,
+      "passed": true
+    },
+    {
+      "id": "oob_02",
+      "query": "how are you?",
+      "score": 0.0,
+      "abstained": true,
+      "source": null,
+      "heading": null,
+      "passed": true
+    }
+  ]
+}
