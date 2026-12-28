@@ -157,19 +157,23 @@ class HybridRAGIndex:
 
     def answer(self, query: str, min_rrf: float = 0.025) -> dict[str, Any]:
         hits = self.search(query, top_k=2)
-        if not hits or hits[0]["rrf_score"] < min_rrf:
+        if not hits:
             return {
                 "query": query,
                 "abstained": True,
-                "reason": "Insufficient retrieval confidence; route to human or read-only SQL tool.",
+                "reason": "No retrieval candidates available.",
                 "citations": [],
             }
         top = hits[0]
-        if top["rrf_score"] < min_rrf or (top["bm25_score"] <= 0.0 and top["dense_score"] <= 0.05):
+        if (
+            top["rrf_score"] < min_rrf
+            or top["bm25_score"] < 1.5
+            or (top["bm25_score"] < 2.0 and top["dense_score"] < 0.25)
+        ):
             return {
                 "query": query,
                 "abstained": True,
-                "reason": "Insufficient lexical/semantic signal; route to human or read-only SQL tool.",
+                "reason": "Insufficient retrieval signal; route to human or read-only SQL tool.",
                 "citations": [],
             }
         return {
@@ -179,15 +183,6 @@ class HybridRAGIndex:
             "citations": [top["doc_id"]],
             "candidates": hits,
         }
-        top = hits[0]
-        return {
-            "query": query,
-            "abstained": False,
-            "answer": f"[{top['doc_id']}] {top['snippet']}",
-            "citations": [top["doc_id"]],
-            "candidates": hits,
-        }
-
 
 def load_chunks(jsonl_path: Path) -> list[Chunk]:
     chunks: list[Chunk] = []
