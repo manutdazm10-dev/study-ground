@@ -1,0 +1,3 @@
+{"id": "doc_sku_104", "source": "catalog/skus.md", "title": "SKU-104 Countertop Blender", "text": "Model SKU-104 is a 900W countertop blender with a 1.5L glass jar and pulse mode. Return window is 30 days unopened."}
+{"id": "doc_ret_01", "source": "policies/returns.md", "title": "Electronics & Appliances Returns", "text": "Opened small appliances can be exchanged within 14 days with a receipt. Missing accessories incur a 15% restocking fee."}
+{"id": "doc_pos_02", "source": "ops/pos_faq.md", "title": "Stock & Pricing Guardrail", "text": "Live inventory counts and promotional prices must come from read-only SQL queries, never from cached text chunks."}
