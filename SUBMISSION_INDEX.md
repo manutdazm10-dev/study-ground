@@ -15,7 +15,7 @@
 | 5 | Retrospective (500–800 words) | *[RETROSPECTIVE_WEEK1.md](./RETROSPECTIVE_WEEK1.md)* | Draft next | Addressed to Week-1 self; verify exact word count before submit |
 | 6 | Portal Hours Log | FlyRank Portal | 146.5 hrs logged | Reconcile any final submission/lock status & recent prep dates |
 | 7 | FlyRank Domain Site | *(https://azm-ali.netlify.app/)* | published/Live | Confirm live DNS/publish rather than local or draft preview |
-| 8 | Build-in-Public Post | *(Paste published post URL)* | Pending publish | Summarize v1 -> v2, key limitation, verification, repo & site links |
+| 8 | Build-in-Public Post | *(https://lnkd.in/p/daidKpnS)* | Posted | Summarize v1 -> v2, key limitation, verification, repo & site links |
 
 ## Verification Notes
 - **No overclaims:** Only StudyGround v2 (`eval_v2.py`: `5/5` / `1.00`) is claimed as executed and verified in this package.
