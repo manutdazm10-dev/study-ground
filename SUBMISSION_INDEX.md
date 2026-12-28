@@ -13,7 +13,7 @@
 | 3 | Track Notebooks & Artifacts | *( `w01_research_question.ipynb`(https://github.com/manutdazm10-dev/Flyrank-ml-azm/blob/main/work/notebooks/w01_research_question.ipynb), `w02_ml_task_framing.ipynb`(https://github.com/manutdazm10-dev/Flyrank-ml-azm/blob/main/work/notebooks/w02_ml_task_framing.ipynb), `w04_signal_audit.ipynb`(https://github.com/manutdazm10-dev/Flyrank-ml-azm/blob/main/work/notebooks/w04_signal_audit.ipynb), prompt logs)* | Verified | Confirm all links resolve without auth/404 errors |
 | 4 | Hybrid RAG Capstone Note | [CAPSTONE_HYBRID_RAG.md](./capstone/CAPSTONE_HYBRID_RAG.md) | Scoped / Docs Only | Explicitly marked non-deployed; no external eval report attached |
 | 5 | Retrospective (500–800 words) | *[RETROSPECTIVE_WEEK1.md](./RETROSPECTIVE_WEEK1.md)* | Draft next | Addressed to Week-1 self; verify exact word count before submit |
-| 6 | Portal Hours Log | FlyRank Portal | Pending reconciliation | Reconcile coding, `eval_v2.py`, notebook, demo, and doc hours |
+| 6 | Portal Hours Log | FlyRank Portal | 146.5 hrs logged | Reconcile any final submission/lock status & recent prep dates |
 | 7 | FlyRank Domain Site | *(Paste live FlyRank domain URL)* | Pending publish | Confirm live DNS/publish rather than local or draft preview |
 | 8 | Build-in-Public Post | *(Paste published post URL)* | Pending publish | Summarize v1 -> v2, key limitation, verification, repo & site links |
 
