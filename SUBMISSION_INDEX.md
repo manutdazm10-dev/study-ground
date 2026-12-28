@@ -9,7 +9,7 @@
 | # | Deliverable | Location / Link | Status | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | StudyGround v2 Repo & README | [study-ground](https://github.com/manutdazm10-dev/study-ground) | Verified in Codespaces | Zero-dependency TF-IDF CLI, `0.18` abstention, `eval_v2.py` (`5/5`, `1.00`), standalone `tracker.py` & `scheduler.py` |
-| 2 | Live Demo Video | *[(Paste Unlisted YouTube / Drive URL)](https://docs.google.com/videos/d/12_FCEN-rdLx26x0avhJ2V9yR4kTe5W943ZittqOgrtY/edit?usp=drive_link)* | Pending link check | 3–5 min Codespaces walkthrough covering 1 design decision & 1 limitation |
+| 2 | Live Demo Video | *[VIDEO LINK](https://docs.google.com/videos/d/12_FCEN-rdLx26x0avhJ2V9yR4kTe5W943ZittqOgrtY/edit?usp=drive_link)* | Pending link check | 3–5 min Codespaces walkthrough covering 1 design decision & 1 limitation |
 | 3 | Track Notebooks & Artifacts | *(Paste links to `w01_research_question.ipynb`, `w02_ml_task_framing.ipynb`, `w04_signal_audit.ipynb`, prompt logs)* | Needs link verification | Confirm all links resolve without auth/404 errors |
 | 4 | Hybrid RAG Capstone Note | [CAPSTONE_HYBRID_RAG.md](./capstone/CAPSTONE_HYBRID_RAG.md) | Scoped / Docs Only | Explicitly marked non-deployed; no external eval report attached |
 | 5 | Retrospective (500–800 words) | *(Link `RETROSPECTIVE_WEEK1.md` or note "Submitted in portal")* | Draft next | Addressed to Week-1 self; verify exact word count before submit |
