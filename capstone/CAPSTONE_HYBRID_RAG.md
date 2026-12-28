@@ -20,3 +20,8 @@ PII & Input Sanitization Layer
 Context Assembly & Grounding Check
         ├─ Insufficient / unverified context ──▶ Abstain / Safe Fallback
         └─ Grounded context present          ──▶ Response Generation
+        ## Prototype Status (FL-10)
+
+- **Current state:** Architecture specification paired with a minimal local prototype in `hybrid_rag_prototype/`.
+- **Included files:** `hybrid_rag.py` (BM25 + RRF + abstention check, optional OpenRouter/OpenAI embeddings with deterministic hash fallback), `eval_hybrid.py`, and `data/sample_docs.jsonl`.
+- **Not yet done:** Production deployment, external retrieval benchmarks on real catalogs, live read-only SQL/POS wiring, and adversarial PII/prompt-injection testing.
